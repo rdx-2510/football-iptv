@@ -102,6 +102,7 @@ jobs:
             echo "No changes detected."
           else
             git commit -m "Update IPTV playlist"
-            git push
+            git pull --rebase -X theirs origin "${{ github.ref_name }}"
+            git push origin "${{ github.ref_name }}"
             echo "Changes pushed successfully."
           fi
