@@ -1,24 +1,24 @@
 #EXTM3U
-#EXTINF:-1 group-title="Football",00:00 - 01/01 - AL ITTIHAD(KSA) VS AL TAAWOUN - ASTRA
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
+#EXTINF:-1 group-title="Football",00:00 - 01/01 - AL ITTIHAD(KSA) VS AL TAAWOUN - KEN
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel11.flv
-#EXTINF:-1 group-title="Football",00:00 - 01/01 - AL ITTIHAD(KSA) VS AL TAAWOUN - HD ASTRA
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1080.nyxelledgepipeline.com/live/channel18.flv
+#EXTINF:-1 group-title="Football",00:00 - 01/01 - AL ITTIHAD(KSA) VS AL TAAWOUN - HD KEN
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798675741-0-0-67653d411d27608afc84ea69dec865c2
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798704157-0-0-c1722e1821869f698507c1075939b481
 #EXTINF:-1 group-title="Basketball",00:00 - 01/01 - GROSUPLJE VS AJDO VS CINA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=96c65b78486e4bc0c1195713dd44cc3c&wsABSTime=1798719064
+https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=d2a6daeef6a10e734ecc45e0d8e944aa&wsABSTime=1798747486
 #EXTINF:-1 group-title="Football",00:00 - 01/01 - NOUAKCHOTT ACADEMIE VS AS DOUANES NOUAKCHOTT - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=6105035d8bb8a530b989ca2c0cabfae7&wsABSTime=1798719160
+https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=738a651759e0e33e3ed6ca6c0ddf6310&wsABSTime=1798747592
 #EXTINF:-1 group-title="Basketball",01:00 - 01/01 - CHARLOTTE HORNETS VS SAN ANTONIO SPURS - ALAN
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -28,17 +28,22 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798675809-0-0-81a228c9aa8d95d801cda09e1949954d
+https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798704223-0-0-ecf2114269b5326ffcafb389f0599cad
 #EXTINF:-1 group-title="Basketball",01:00 - 01/01 - CLEVELAND CHARGE VS DELAWARE BLUE COATS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=afb7fd1e19be9d5229fc25c310c87839&wsABSTime=1798719011
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=0da3df04fd14cd264f2804b7b18afc9f&wsABSTime=1798747424
+#EXTINF:-1 group-title="Tennis",01:10 - 01/01 - ERKEZHAN ARYSTANBEKOVA VS KAYA MOE - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel52/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel52/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel52.flv?wsSecret=7b25c74dfffea2673ccd7608e8c96f62&wsABSTime=1798747461
 #EXTINF:-1 group-title="Football",02:50 - 01/01 - ASC GENDRIM VS ASC SNIM - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=c4e2601886a4eb70c63958da18f8d1e3&wsABSTime=1798718973
+https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=dbc42a145958851341ac959ee36db964&wsABSTime=1798747385
 #EXTINF:-1 group-title="Basketball",03:00 - 01/01 - ATLANTA HAWKS VS MILWAUKEE BUCKS - KOBE
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -48,27 +53,27 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798675781-0-0-2a17e44b4f0655821b0dfa4f2393dbef
+https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798704193-0-0-bcc13e31966d4eac47ac087c4eaacee5
 #EXTINF:-1 group-title="Football",03:00 - 01/01 - CAVALIER FC VS MOUNT PLEASANT FA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=b12b04ffee55028d470c1e5f4d487e2a&wsABSTime=1798718999
+https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=c86a8391bf5ee8c147e11b2baaf21e43&wsABSTime=1798747412
 #EXTINF:-1 group-title="Basketball",03:00 - 01/01 - CLEVELAND CAVALIERS VS LOS ANGELES CLIPPERS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=7c84afe59a3a21c805072726821bc116&wsABSTime=1798719010
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=4508b758c1b03570949c2eca222ad159&wsABSTime=1798747422
 #EXTINF:-1 group-title="Basketball",03:00 - 01/01 - INDIANA PACERS VS ORLANDO MAGIC - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=523f0ba76e4e81ece8237ba2b3071b73&wsABSTime=1798719089
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=e2af305fd0f9760d22c656e4660e1159&wsABSTime=1798747514
 #EXTINF:-1 group-title="Football",03:00 - 01/01 - PORTMORE UNITED VS ARNETT GARDENS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=d13b0ef55d29fe158e2b42be157ba8ae&wsABSTime=1798719205
+https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=cba9b5f89a5f23844ffe8e52c1f5b281&wsABSTime=1798747627
 #EXTINF:-1 group-title="Football",03:00 - 01/01 - RACING UNITED VS MOLYNES UNITED - SILVA
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -78,7 +83,7 @@ https://live1080.nyxelledgepipeline.com/live/channel20.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798676019-0-0-fd5d52e111ad14a0143a32a5166b42ae
+https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798704442-0-0-4fb63244fb9800dd8b54ca3ac61894d3
 #EXTINF:-1 group-title="Basketball",04:00 - 01/01 - MINNESOTA TIMBERWOLVES VS DENVER NUGGETS - ALAN
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -88,32 +93,22 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798675940-0-0-24e12c9c4d06c2c7e1e9bc7ec3c0bebf
-#EXTINF:-1 group-title="Football",04:00 - 01/01 - QUERETARO FC VS NECAXA - LOGAN
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel23.flv
-#EXTINF:-1 group-title="Football",04:00 - 01/01 - QUERETARO FC VS NECAXA - HD LOGAN
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798676017-0-0-240fbae6bc4acc59d908fe431f9c7cfe
+https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798704369-0-0-e60e6769f2ba477a111cee749b2b7a25
 #EXTINF:-1 group-title="Basketball",05:00 - 01/01 - JACKSONVILLE STATE VS MIDDLE TENNESSEE STATE - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=5da6dad9a35d5d143372a45c0d03e43a&wsABSTime=1798719093
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=6785c9dd20dadb9d7f4d3fced8aaaef1&wsABSTime=1798747517
 #EXTINF:-1 group-title="Basketball",05:00 - 01/01 - SAN DIEGO STATE VS LIFE PACIFIC COLLEGE - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=06087e0192eb91381798719f6374dcdb&wsABSTime=1798719226
+https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=df88482be350cbbd0597e054e17b2c0f&wsABSTime=1798747650
 #EXTINF:-1 group-title="Basketball",06:00 - 01/01 - KENNESAW STATE VS WESTERN KENTUCKY - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=e5fa5803b9b141712c7028ba93377b95&wsABSTime=1798719111
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=e2c8a4ba48d4e90fca353633d0f86a04&wsABSTime=1798747535
 #EXTINF:-1 group-title="Basketball",06:00 - 01/01 - SACRAMENTO KINGS VS BROOKLYN NETS - TOMMY
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -123,22 +118,22 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798676024-0-0-c29e52e5260be39026ff2328fa35d1b8
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798704448-0-0-80f06bfd7a43cd3684727ef6da73a600
 #EXTINF:-1 group-title="Basketball",07:00 - 01/01 - BUTLER VS UCONN HUSKIES - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=504caeb3765f5243a18e1e4ec79fa55c&wsABSTime=1798718990
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=627688d4b4a6b9be196be4a5e250a2dd&wsABSTime=1798747406
 #EXTINF:-1 group-title="Basketball",07:00 - 01/01 - UNIVERSITY OF WEST FLORIDA VS EASTERN KENTUCKY - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=011a67a0812dc161bc9134a9c742bf6c&wsABSTime=1798719261
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=41843d20519947c1b53149d2269b0d91&wsABSTime=1798747687
 #EXTINF:-1 group-title="Basketball",08:00 - 01/01 - EASTERN WASHINGTON VS SOUTHERN UTAH - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=d15886d02211284653e96e2b2b9275d3&wsABSTime=1798719044
+https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=bbb7e1d4ccd1912de69bb9a4a277f3fb&wsABSTime=1798747459
 #EXTINF:-1 group-title="Basketball",08:00 - 01/01 - NEW ORLEANS PELICANS VS LOS ANGELES LAKERS - KOBE
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -148,7 +143,7 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798675961-0-0-b4fbd328aa3483f39d2fdb7e5a1880e3
+https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798704391-0-0-372a3bba664fc3fcbad3d76a518e72fb
 #EXTINF:-1 group-title="Basketball",08:00 - 01/01 - OKLAHOMA CITY THUNDER VS MIAMI HEAT - ALAN
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -158,7 +153,7 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798675996-0-0-3bec8d94705fb216b87271512c0e44ca
+https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798704424-0-0-dc38428b334b0533115e7cf30962ee8d
 #EXTINF:-1 group-title="Football",08:05 - 01/01 - NỮ MYNAVI SENDAI VS NỮ ALBIREX NIIGATA - BEE
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -168,17 +163,17 @@ https://live1080.nyxelledgepipeline.com/live/channel8.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798675975-0-0-f9348d7385e9d89a2c06ea000f09fc91
+https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798704406-0-0-826669a938b1bc101e6f2aa9327e70b3
 #EXTINF:-1 group-title="Basketball",08:30 - 01/01 - UNIVERSITY OF SOUTHERN INDIANA VS TENNESSEE STATE - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=aac1cd6c1b7275f505f06666d7c15831&wsABSTime=1798719259
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=81be1c4962975d195d92f95c60667d1d&wsABSTime=1798747685
 #EXTINF:-1 group-title="Basketball",09:00 - 01/01 - CAL BAPTIST VS UC SANTA BARBARA GAUCHOS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=28447b74f96f953bd3cf09bc47a9ba40&wsABSTime=1798718996
+https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=6f3f9a06919154af695a78cd81f1e2d2&wsABSTime=1798747411
 #EXTINF:-1 group-title="Tennis",09:00 - 01/01 - DINO PRIZMIC VS ALEKSANDR SHEVCHENKO - VIC
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -188,7 +183,7 @@ https://live1080.nyxelledgepipeline.com/live/channel32.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798675841-0-0-0f2ad25fdd3ad4f56b0215d6d8448c4b
+https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798704256-0-0-32096cd41d6c91c937b636ed69b6729b
 #EXTINF:-1 group-title="Basketball",09:00 - 01/01 - PHOENIX SUNS VS NEW YORK KNICKS - TOMMY
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -198,12 +193,12 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798676002-0-0-311ebf6ddb23c3f06f169adba4d24b5c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798704428-0-0-d2c2620e6b14392665ef152be609d582
 #EXTINF:-1 group-title="Basketball",09:00 - 01/01 - SAN DIEGO CLIPPERS VS AUSTIN SPURS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=6a7680da3e328208315fc410c6686cf1&wsABSTime=1798719225
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=6a2758a74707a530ad8bc28146b37e30&wsABSTime=1798747647
 #EXTINF:-1 group-title="Tennis",10:10 - 01/01 - DONNA VEKIC VS YULIA PUTINTSEVA - VIC
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -213,7 +208,7 @@ https://live1080.nyxelledgepipeline.com/live/channel32.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798675844-0-0-438c7fccf1c1b1766e2bfd7ef2be5afc
+https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798704260-0-0-b1b444a3ed17ba9d7d31774060983d34
 #EXTINF:-1 group-title="Football",11:00 - 01/01 - AUCKLAND FC VS ADELAIDE UNITED - TOM
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -223,7 +218,7 @@ https://live1080.nyxelledgepipeline.com/live/channel4.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798675781-0-0-5c9dd408eeb6f58ade215eed9d6b1c3c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798704196-0-0-a302557f4b8c1b75a33d999d88c5122e
 #EXTINF:-1 group-title="Football",11:45 - 01/01 - KASHIMA ANTLERS VS GAMBA OSAKA - FELIX
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -233,302 +228,302 @@ https://live1080.nyxelledgepipeline.com/live/channel24.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001798675912-0-0-9da2d37f3bcbcf63b57cc570a3a93392
+https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001798704335-0-0-1843e460507ddbc8f24931f00c2b9240
 #EXTINF:-1 group-title="Basketball",12:00 - 01/01 - WONJU DONGBU PROMY VS CHANGWON LG SAKERS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676088-0-0-69f4e171c440bf602bf5f5c97cabc521
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704505-0-0-68cad1ba2382c0b6e7d42a40e87f74ad
 #EXTINF:-1 group-title="Basketball",12:05 - 01/01 - KOBE STORKS VS SHINSHU BRAVE WARRIORS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=9c60ce0d1dc37d0058f3d37bb9af780d&wsABSTime=1798719117
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=7b18802294cb5bf5ac57e8c65de2aa5e&wsABSTime=1798747541
 #EXTINF:-1 group-title="Football",13:00 - 01/01 - NỮ NEWCASTLE JETS VS NỮ WELLINGTON PHOENIX - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675975-0-0-ce2bcaec0fa0945640a3f3e388727eba
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704403-0-0-14837b2e0fbbb82b0145d74ec3c25f45
 #EXTINF:-1 group-title="Basketball",13:05 - 01/01 - KAWASAKI BRAVE THUNDERS VS AKITA NORTHERN HAPPINETS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=a82103ca02b9e406f3941809eb437baa&wsABSTime=1798719109
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=180487eaab125dc64093689ade6f6df1&wsABSTime=1798747532
 #EXTINF:-1 group-title="Football",13:30 - 01/01 - ABA PREFECTURE TEAM VS YIBIN TEAM - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=a304f1b79263f7e5b4c6e23ec32b2133&wsABSTime=1798718921
+https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=d19627247842ed6be48ae7b88a97a415&wsABSTime=1798747330
 #EXTINF:-1 group-title="Football",14:00 - 01/01 - CROWNITY DISTRICT VS EASTERN AA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=d7024185e8b3b7360146947fe25c9597&wsABSTime=1798719017
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=313058184a0738bf45a688ea2af4cb00&wsABSTime=1798747433
 #EXTINF:-1 group-title="Basketball",14:00 - 01/01 - NỮ WOORI WIBEE VS NỮ KB STARS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=61d457bbce0aac50edbbb4a5bf0593fc&wsABSTime=1798719184
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=a3c3b32f78b017ab2fa505c1143c724f&wsABSTime=1798747611
 #EXTINF:-1 group-title="Basketball",14:30 - 01/01 - ULSAN PHOEBUS VS SEOUL SK KNIGHTS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676057-0-0-d4b8ece796076d11dd860fb2aa38d26c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704483-0-0-44b65770577548cbc5b2546f7bc4b512
 #EXTINF:-1 group-title="Football",15:00 - 01/01 - BANGLADESH POLICE VS BASHUNDHARA KINGS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=d4213cca8f6d0415a6f56457f25947bf&wsABSTime=1798718979
+https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=70e3a31171f3b7e58a89bb1c2a081084&wsABSTime=1798747392
 #EXTINF:-1 group-title="Football",15:00 - 01/01 - WESTERN SYDNEY WANDERERS FC VS MACARTHUR FC - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676080-0-0-789e17c70883dbcd5515e851ca3f311c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704500-0-0-d8ffd2cb45e1de157046acbe8f845454
 #EXTINF:-1 group-title="Basketball",15:05 - 01/01 - ALVARK TOKYO VS GUNMA CRANE THUNDERS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=fcbfcd62b866ea06f9f140e9853b830d&wsABSTime=1798718956
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=10c8a8a7ecb248426c37c86df6db5dcd&wsABSTime=1798747372
 #EXTINF:-1 group-title="Football",15:30 - 01/01 - ARAMBAGH KS VS PWD SPORTS CLUB - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=f090781a3457dae29a4d8196ca8625fe&wsABSTime=1798718963
+https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=1750dfa3a0f95fe387e1d1407660f7ba&wsABSTime=1798747379
 #EXTINF:-1 group-title="Football",15:30 - 01/01 - FUMC CLUB VS CHATTOGRAM CITY FC - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=c0f31d9852748bf1f3b602c637a7f576&wsABSTime=1798719050
+https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=9f072d9329a6a5eb4d8669d47190e229&wsABSTime=1798747474
 #EXTINF:-1 group-title="Football",15:30 - 01/01 - MOHAMMEDAN DHAKA VS BROTHERS UNION - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=fee85278d4b870bd8fce347c6f2923d8&wsABSTime=1798719140
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=31d637302ebd5b3b6de07a2190c8c22f&wsABSTime=1798747568
 #EXTINF:-1 group-title="Basketball",15:30 - 01/01 - TASMANIA JACKJUMPERS VS PERTH WILDCATS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676048-0-0-08b4fe5bfdea7ecae6cba77cff334d18
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704474-0-0-eeed3167b79c1813f210eaac4a4b8fb6
 #EXTINF:-1 group-title="Football",16:00 - 01/01 - SAGAING UNITED VS YANGON UNITED - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676021-0-0-ab904877a3136063e8048cef59a0c3ba
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704445-0-0-e190b2c1ab9acc76271603cf58fdf17b
 #EXTINF:-1 group-title="Football",17:00 - 01/01 - HAPOEL AZOR VS NORDIA JERUSALEM - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=31a48209c5e049f02e2b16952bc98540&wsABSTime=1798719073
+https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=bd9324c81d4c841ea9cd45f7a9ae5bf4&wsABSTime=1798747499
 #EXTINF:-1 group-title="Football",17:20 - 01/01 - HAPOEL HADERA VS HOLON YERMIYAHU - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=c16db515f871fa47780cc0388f89066a&wsABSTime=1798719077
+https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=e28c1779a16a43a2320ad4be1bf4cf1e&wsABSTime=1798747501
 #EXTINF:-1 group-title="Football",17:25 - 01/01 - MOADON SPORT TIRA VS M. KIRYAT ATA-BIALIK - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=54d4528a4107774649d9e284bb147d6a&wsABSTime=1798719136
+https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=a8319b1c6640836f290068d92d2287e6&wsABSTime=1798747565
 #EXTINF:-1 group-title="Football",17:30 - 01/01 - HAPOEL NOF HAGALIL VS IRONI NESHER - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=505603c2b0b574bf0729b8d58cdfc2f2&wsABSTime=1798719080
+https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=42bf0d8dfa3b7693a7d55b6e8dd89c78&wsABSTime=1798747505
 #EXTINF:-1 group-title="Football",18:00 - 01/01 - FC TZEIREY TAMRA VS MACCABI NEVE SHAANAN ELDAD - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=33ca925a85d34c2076b9328d793e7091&wsABSTime=1798719048
+https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=ef86325621e47f61d8d2ae541118dca8&wsABSTime=1798747468
 #EXTINF:-1 group-title="Football",18:35 - 01/01 - GUANGYUAN TEAM VS DEYANG TEAM - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=c7cf87d0b2fbf17e4b54e05ceb9d8c6b&wsABSTime=1798719067
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=cbe7a75364bac821ee7cf453e816ea72&wsABSTime=1798747492
 #EXTINF:-1 group-title="Basketball",18:35 - 01/01 - GUANGZHOU LIONS VS JIANGSU DRAGONS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=09e3813d75bd6183020d2becbc8e82f9&wsABSTime=1798719071
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=e9dfa2284c02558abb212e5d4c81a3c6&wsABSTime=1798747495
 #EXTINF:-1 group-title="Basketball",18:35 - 01/01 - NINGBO ROCKETS VS XINJIANG FLYING TIGERS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=8ee83e1a4f5adfe3032c6661f8448856&wsABSTime=1798719157
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=4335ec7dcbc3460949ff6f816f1de44e&wsABSTime=1798747590
 #EXTINF:-1 group-title="Football",18:35 - 01/01 - PANZHIHUA TEAM VS GUANGAN TEAM - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=d97244d8e0be3aac2ca3e1ccd9b15c2c&wsABSTime=1798719193
+https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=72a275deafd6756ddc18a483adcb8ce8&wsABSTime=1798747621
 #EXTINF:-1 group-title="Basketball",18:35 - 01/01 - QINGDAO GUOXIN VS SHANXI LOONGS FENJIU - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=462d727bb9a30e21dcd3ae164594d562&wsABSTime=1798719206
+https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=54fee548c66af38dcc87614db4b5fa6c&wsABSTime=1798747630
 #EXTINF:-1 group-title="Basketball",18:35 - 01/01 - SHANDONG HI-SPEED VS GUANGSHA LIONS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=6317792e6dc9f9aa9f8cf1e364460472&wsABSTime=1798719228
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=0015e5c5d22c848d8e73b426b71f7157&wsABSTime=1798747652
 #EXTINF:-1 group-title="Basketball",18:35 - 01/01 - SHANGHAI SHARKS VS BEIJING DUCKS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=bcbe7e776c2a023fe60b40e8519ccafb&wsABSTime=1798719232
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=6e25a0e0f7486e9e092c9a757f2e248b&wsABSTime=1798747656
 #EXTINF:-1 group-title="Basketball",18:35 - 01/01 - TIANJIN PIONEERS VS SICHUAN BLUE WHALES - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=322e971e1d30cd7085fa76e76a4d43bb&wsABSTime=1798719251
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=d5bf466b24f674146469b6ab42a0cc66&wsABSTime=1798747676
 #EXTINF:-1 group-title="Football",19:00 - 01/01 - AL SAFA VS AL-BATIN - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=973b93d14b418e092425890f1caf96fc&wsABSTime=1798718947
+https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=10b6f828dc8f338ff4c0a94231f13b8a&wsABSTime=1798747361
 #EXTINF:-1 group-title="Basketball",19:00 - 01/01 - SHANGHAI BLACKBIRD VS YANTAI WHITE SWALLOW - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=e4b09dbfb4a138f32531ef2cf67d89c5&wsABSTime=1798719232
+https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=c7628595c04d0d8f0055342e0a139883&wsABSTime=1798747654
 #EXTINF:-1 group-title="Football",19:30 - 01/01 - AL-QOTAH VS AL NAIRYAH - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=4dba45ba8bbf19af58bca1cf0a5560b8&wsABSTime=1798718943
+https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=024bfe681cf4be6c6d4f4be9703b2c61&wsABSTime=1798747360
 #EXTINF:-1 group-title="Football",19:30 - 01/01 - DEFENCE FORCE ETH VS ADAMA CITY - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=4b68ac99add0c86f811fb9e7f7f595dc&wsABSTime=1798719027
+https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=e0f3d405518d0cd4444b4cdc36614a7e&wsABSTime=1798747444
 #EXTINF:-1 group-title="Football",19:30 - 01/01 - MILLWALL VS WOLVERHAMPTON - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675930-0-0-a9589e145c8101d0129711ccfdb23c2c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704359-0-0-ff5d515a6be0e015ed200c1a83a0a043
 #EXTINF:-1 group-title="Football",19:50 - 01/01 - ABHA VS AL FATEH - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675721-0-0-f11b8f98bdc9dd24252582595955d31a
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704130-0-0-efdc4bba0b4a586af40a7a73d4167d29
 #EXTINF:-1 group-title="Football",19:50 - 01/01 - WAJJ VS HOTTAIN (KSA) - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798676072-0-0-ce27267717f2906a7ee8c0596d6ae75a
+https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798704492-0-0-9eeef1b8bfd260885a2b6e9e26e9541c
 #EXTINF:-1 group-title="Football",20:00 - 01/01 - BNEI YEHUDA VS HAPOEL AKKO - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=d40c7aecebc9c2396c678e352843072b&wsABSTime=1798718985
+https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=6014df2b484ddd1d4f14b74db0f23b79&wsABSTime=1798747401
 #EXTINF:-1 group-title="Football",20:00 - 01/01 - HALABA CITY VS HAWASSA CITY - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=b039bda26055244ac81b09f7f3d85932&wsABSTime=1798719072
+https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=e1f75dfd883b33be50e070b650ecbcf5&wsABSTime=1798747497
 #EXTINF:-1 group-title="Football",20:00 - 01/01 - HAPOEL KFAR SABA VS MACCABI HERZLIYA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel12/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=9153fc1c5eba9f6c0b8c30875c92787f&wsABSTime=1798719078
+https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=93315be99a3f38bfb65c84c7fa131940&wsABSTime=1798747503
 #EXTINF:-1 group-title="Football",20:00 - 01/01 - HAPOEL RAANANA VS HAPOEL AFULA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=a09daf78d72e52fff48adb86372ba89f&wsABSTime=1798719083
+https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=154594c092b2aaf9c77ce05231f6d257&wsABSTime=1798747508
 #EXTINF:-1 group-title="Football",20:00 - 01/01 - HOMS AL FIDAA SC VS AL-KARAMAH - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=147a4b95f222ecee95edf506f98c1cf3&wsABSTime=1798719085
+https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=be5091abac32ad089a262ff0b7b4edf3&wsABSTime=1798747510
 #EXTINF:-1 group-title="Football",20:00 - 01/01 - KIRYAT GAT VS IRONI MODIIN - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=0898499173aa9fbca409d5f64c744e9e&wsABSTime=1798719115
+https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=64851fb5d4b170df9650914a48da373c&wsABSTime=1798747539
 #EXTINF:-1 group-title="Football",20:00 - 01/01 - MACCABI AHI NAZARETH VS MACCABI JAFFA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=eec1cdf86c8900a1b4c32be75afa03bf&wsABSTime=1798719128
+https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=bb19aec8cdf354f29118127745493583&wsABSTime=1798747555
 #EXTINF:-1 group-title="Football",20:15 - 01/01 - MUAITHER SC VS AL MESAIMEER - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=6434ecd1210a808d53c3bc8b09aa75d8&wsABSTime=1798719142
+https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=e61b407e519d54315ddc0fcfb58cb0b1&wsABSTime=1798747574
 #EXTINF:-1 group-title="Football",20:30 - 01/01 - AL ITTIHAD SC VS AL WATAN - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=b7702744ce8fc1ba64502589619f96c9&wsABSTime=1798718935
+https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=1d05d9d64f0f25399964b4b3a3965c2d&wsABSTime=1798747346
 #EXTINF:-1 group-title="Football",20:30 - 01/01 - GHAZ AL SHAMAL VS DIYALA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675852-0-0-11ddec5580a86587a83a08af69de08de
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704279-0-0-71e9d10ad7235ae8575c3aec762a5a42
 #EXTINF:-1 group-title="Football",21:00 - 01/01 - NEOM SC VS AL AHLI SC - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675953-0-0-b4805ca9632275f151210129cbbaee22
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704384-0-0-70fc51f1913dd86cf6584f80eaa130d0
 #EXTINF:-1 group-title="Football",22:00 - 01/01 - BRISTOL CITY VS WEST HAM - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675788-0-0-2df29bc3275b35db514e96ebfd5cc75a
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704204-0-0-b8684bdc7a4b6fb065218182ff772f93
 #EXTINF:-1 group-title="Football",22:00 - 01/01 - SOUTHAMPTON VS CARDIFF CITY - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676037-0-0-fe72fcc6c7703d63af36c3371a242192
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704460-0-0-c876c7b79a051c347016ca53c6ba593e
 #EXTINF:-1 group-title="Basketball",23:30 - 01/01 - WIKANA START SA LUBLIN VS SK LEGIA WARSZAWA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=3200f83aa1dabcdbf3714aae902527fc&wsABSTime=1798719282
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=cbcaec561cba1ed5836e55ccb82c78da&wsABSTime=1798747702
 #EXTINF:-1 group-title="Basketball",00:00 - 02/01 - AL SHAMAL VS AL AHLI - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=fd68539c50f6d141f6146514df193c15&wsABSTime=1798718950
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=af64c14b815394e1caa3d2e3642bb428&wsABSTime=1798747366
 #EXTINF:-1 group-title="Basketball",02:00 - 02/01 - LAKETOWN SQUADRON VS WISCONSIN HERD - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=d032f33d4afceda3cd774a9176e7864f&wsABSTime=1798719121
+https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=ed7fcb213e143eb002f7490e2107cab8&wsABSTime=1798747543
 #EXTINF:-1 group-title="Basketball",02:00 - 02/01 - QUINNIPIAC VS SAINT PETER\'S PEACOCKS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=30228da1c88ccb6aa861236babd76da0&wsABSTime=1798719212
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=d88fd7ad2df13dc0911147690e49bdfc&wsABSTime=1798747634
 #EXTINF:-1 group-title="Basketball",03:00 - 02/01 - WESTCHESTER KNICKS VS OSCEOLA MAGIC - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=56ad80540f7cbf6d4702dd3e87357592&wsABSTime=1798719279
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=3c9e9aab75e793adec65a83f6efa21c6&wsABSTime=1798747698
 #EXTINF:-1 group-title="Basketball",05:00 - 02/01 - WASHINGTON WIZARDS VS SAN ANTONIO SPURS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676074-0-0-7c623bf202570ad9bcb4113f2bde53da
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704496-0-0-178e66eca20cd7b030356fbd4a6e9041
 #EXTINF:-1 group-title="Basketball",07:00 - 02/01 - GRAND RAPIDS GOLD VS WINDY CITY BULLS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=49087267aac9586e99b83b3151118226&wsABSTime=1798719059
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=027588309c2e986c3baa54b7185825a4&wsABSTime=1798747483
 #EXTINF:-1 group-title="Basketball",07:00 - 02/01 - RIDER VS FAIRFIELD UNIVERSITY - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=4bac841389f104f7e5897b6cdad0ad4e&wsABSTime=1798719218
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=e5c8cb1d01fe81949fac7349b8475026&wsABSTime=1798747639
 #EXTINF:-1 group-title="Basketball",07:30 - 02/01 - DETROIT PISTONS VS ORLANDO MAGIC - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675830-0-0-3adfcd5818616c071164c1cf213bdd56
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704246-0-0-93d1935cc292ea4479447073858ae843
 #EXTINF:-1 group-title="Basketball",07:30 - 02/01 - TORONTO RAPTORS VS LOS ANGELES CLIPPERS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676052-0-0-6cc87c81eb196b995932356a1e69c979
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704479-0-0-41808b0cd6366f6d89b8f43a2eb1f047
 #EXTINF:-1 group-title="Tennis",07:40 - 02/01 - ARTHUR FILS VS ARTHUR FERY - VIC
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -538,52 +533,52 @@ https://live1080.nyxelledgepipeline.com/live/channel32.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798675771-0-0-e3f667cd020b12728d844a17271bc07c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798704189-0-0-12d35c51fc1c79d7c411cf5eef413883
 #EXTINF:-1 group-title="Basketball",08:00 - 02/01 - MILWAUKEE BUCKS VS PHILADELPHIA 76ERS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675934-0-0-81353b79b3bd1f7d26999b12f648497d
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704361-0-0-aecab82c4ced77f32bfa42b5f6ad1947
 #EXTINF:-1 group-title="Basketball",08:30 - 02/01 - HOUSTON ROCKETS VS DALLAS MAVERICKS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675887-0-0-31bd0f8aaa24869c81af33adb1434ed4
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704312-0-0-b6134b5160f5b113fc2370b884b9e2cd
 #EXTINF:-1 group-title="Basketball",09:30 - 02/01 - UTAH JAZZ VS BOSTON CELTICS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676064-0-0-7cecf14ef170af197ec6fa5749da051d
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704489-0-0-6be70a9967be312b403081f1312ce9ae
 #EXTINF:-1 group-title="Basketball",11:00 - 02/01 - NỮ TASMANIA JEWELS VS NỮ PERTH LYNX - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=2dc507c055f72445693bd66883031bcf&wsABSTime=1798719179
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=6fa486b43d03f811d83e50587648e3b6&wsABSTime=1798747608
 #EXTINF:-1 group-title="Basketball",12:00 - 02/01 - DAEGU KOGAS VS SUWON SONICBOOM - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=fd6d601fa579eaa4275e6baadbfadbb4&wsABSTime=1798719023
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=264b13d60bc8c1ecd777f58e134e9846&wsABSTime=1798747437
 #EXTINF:-1 group-title="Basketball",12:00 - 02/01 - GOYANG SONO VS BUSAN KCC EGIS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=b350a571917167ebaabf68b39750f2ee&wsABSTime=1798719057
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=0c2f82cf4c33bc1ef7fdb5be779fbc41&wsABSTime=1798747482
 #EXTINF:-1 group-title="Basketball",13:05 - 02/01 - NAGASAKI VELCA VS HIROSHIMA DRAGONFLIES - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=b09ebb6943d1788382acdd594b92f6c5&wsABSTime=1798719148
+https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=677fe09110a57e2ad0eb40a80ef36dd8&wsABSTime=1798747579
 #EXTINF:-1 group-title="Basketball",13:05 - 02/01 - YOKOHAMA B-CORSAIRS VS ALTIRI CHIBA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=ec5d65661d4b5d6ab9d5898cddd95a8c&wsABSTime=1798719294
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=ad219b2dab3bfdc05e905ffc82b6d322&wsABSTime=1798747716
 #EXTINF:-1 group-title="Basketball",13:30 - 02/01 - KAOHSIUNG AQUAS VS NEW TAIPEI KINGS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=2ffa9d22dc70597c2fc82f324b38b065&wsABSTime=1798719104
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=9289a1669e26af761c42377a8109172f&wsABSTime=1798747526
 #EXTINF:-1 group-title="Tennis",13:30 - 02/01 - LINDA NOSKOVA VS MARIA SAKKARI - VIC
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -593,17 +588,17 @@ https://live1080.nyxelledgepipeline.com/live/channel32.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798675927-0-0-f91800f291c4db264fa8a60a3052df86
+https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798704353-0-0-9da9fe929e7d866716c10b5d2fc0a79b
 #EXTINF:-1 group-title="Basketball",13:30 - 02/01 - LLLAWARRA HAWKS VS CAIRNS TAIPANS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675923-0-0-107698bf426715c654432eee713f3a10
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704350-0-0-b6ad610b23e4b2927d34725eec4cf5b8
 #EXTINF:-1 group-title="Basketball",14:00 - 02/01 - NỮ SINHAN BANK VS NỮ BUCHEON HANABANK - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=3fad53a9984994950962a54a71c33579&wsABSTime=1798719176
+https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=02040226dbdcc6f688854ca5f43ec180&wsABSTime=1798747605
 #EXTINF:-1 group-title="Tennis",14:40 - 02/01 - JIRI LEHECKA VS STEFANOS TSITSIPAS - VIC
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -613,197 +608,102 @@ https://live1080.nyxelledgepipeline.com/live/channel32.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798675903-0-0-d5e081f5e56700d62c23a612e9ab1e66
-#EXTINF:-1 group-title="Football",05:30 - 31/12 - ASA FC VS GUARANY SE - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel35/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798704327-0-0-d9deeb7e2d6599fddd60a2f297a83e7a
+#EXTINF:-1 group-title="Basketball",15:00 - 02/01 - NỮ MELBOURNE BOOMERS VS NỮ BENDIGO SPIRIT - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel35/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel35.flv?wsSecret=b642a77e49bfd268b2f294ba34789a8f&wsABSTime=1798718970
-#EXTINF:-1 group-title="Football",06:00 - 31/12 - CS ESPORTIVO AL VS CRUZEIRO ARAPIRACA - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel36/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel36/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel36.flv?wsSecret=f355b1b4450a9698ac03ad4cc89be1b9&wsABSTime=1798719021
-#EXTINF:-1 group-title="Volleyball",06:00 - 31/12 - NỮ MINNESOTA VS NỮ SALT LAKE - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel82/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel82/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel82.flv?wsSecret=1eaa92c99c6543c9c9377de133ef214a&wsABSTime=1798719168
-#EXTINF:-1 group-title="Basketball",06:00 - 31/12 - VIRGINIA MILITARY VS FURMAN - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=508233088d91022bcc59b238523842ed&wsABSTime=1798719267
-#EXTINF:-1 group-title="Football",06:00 - 31/12 - WATERHOUSE FC VS CHAPELTON - POLO
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel10.flv
-#EXTINF:-1 group-title="Football",06:00 - 31/12 - WATERHOUSE FC VS CHAPELTON - HD POLO
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798676081-0-0-a2b2f954f9e4d84063a97f5b6c0507e7
-#EXTINF:-1 group-title="Basketball",06:00 - 31/12 - WOFFORD VS TENNESSEE TECH - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=c423fb5f3703b3c6acbf0a010132eb71&wsABSTime=1798719285
-#EXTINF:-1 group-title="Tennis",06:30 - 31/12 - JERA STALEY VS MINETH NAWARATHNA - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel50.flv?wsSecret=ca8b09014f6dd8e56da12f0c7f836805&wsABSTime=1798719095
-#EXTINF:-1 group-title="Tennis",07:00 - 31/12 - ARYAN JIT SINGH VS YUGA TASHIRO - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel51/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel51/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel51.flv?wsSecret=196659447b23e87e1cb8433bb840cde2&wsABSTime=1798718969
-#EXTINF:-1 group-title="Basketball",07:00 - 31/12 - DETROIT PISTONS VS NEW ORLEANS PELICANS - TOMMY
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
-#EXTINF:-1 group-title="Basketball",07:00 - 31/12 - DETROIT PISTONS VS NEW ORLEANS PELICANS - HD TOMMY
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798675835-0-0-bb1e6f513539c255f1609a776fab11d5
-#EXTINF:-1 group-title="Basketball",07:00 - 31/12 - GREENSBORO SWARM VS WINDY CITY BULLS - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=ce25d987b7718f6daa506e0f25a76340&wsABSTime=1798719061
-#EXTINF:-1 group-title="Basketball",07:30 - 31/12 - IOWA WOLVES VS STOCKTON KINGS - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=fddb0c80ed8e67afbfd7ce3d0d8a7efb&wsABSTime=1798719091
-#EXTINF:-1 group-title="Basketball",07:30 - 31/12 - TORONTO RAPTORS VS WASHINGTON WIZARDS - LUCAS
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel31.flv
-#EXTINF:-1 group-title="Basketball",07:30 - 31/12 - TORONTO RAPTORS VS WASHINGTON WIZARDS - HD LUCAS
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-31/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-31/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-31.flv?auth_key=3000001798676059-0-0-7c98793111e2d056229545d720a45547
-#EXTINF:-1 group-title="Basketball",08:00 - 31/12 - CHICAGO BULLS VS BOSTON CELTICS - KOBE
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
-#EXTINF:-1 group-title="Basketball",08:00 - 31/12 - CHICAGO BULLS VS BOSTON CELTICS - HD KOBE
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798675813-0-0-6ffa8167a9619882566aeb5a2513f0ab
-#EXTINF:-1 group-title="Volleyball",08:00 - 31/12 - NỮ MADISON VS NỮ AUSTIN - VIC
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel32/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel32/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel32.flv
-#EXTINF:-1 group-title="Volleyball",08:00 - 31/12 - NỮ MADISON VS NỮ AUSTIN - HD VIC
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798675971-0-0-098a437216c85e25720778ffba65cbfa
-#EXTINF:-1 group-title="Basketball",08:00 - 31/12 - OKLAHOMA CITY BLUE VS SALT LAKE CITY STARS - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=2b95873d6a074b239115f3b8931d0b1d&wsABSTime=1798719187
-#EXTINF:-1 group-title="Basketball",08:00 - 31/12 - VIRGINIA TECH VS LOUISVILLE - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=58f7c72b3bb11048203659fbc37d60f5&wsABSTime=1798719270
-#EXTINF:-1 group-title="Tennis",08:30 - 31/12 - YU MAEDA VS KOSUKE SHIBANO - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel52/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel52/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel52.flv?wsSecret=7a16170dbb4ac428a982497a7a4383a2&wsABSTime=1798719297
-#EXTINF:-1 group-title="Football",09:00 - 31/12 - CARTAGINES DEPORTIVA VS DEPORTIVO SAPRISSA - OLER
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel28.flv
-#EXTINF:-1 group-title="Football",09:00 - 31/12 - CARTAGINES DEPORTIVA VS DEPORTIVO SAPRISSA - HD OLER
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-28/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798675802-0-0-ee6b9e720dd5953b24f7a1bc177df379
-#EXTINF:-1 group-title="Basketball",09:00 - 31/12 - PHOENIX SUNS VS PHILADELPHIA 76ERS - ALAN
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel25.flv
-#EXTINF:-1 group-title="Basketball",09:00 - 31/12 - PHOENIX SUNS VS PHILADELPHIA 76ERS - HD ALAN
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798676003-0-0-d7131e56e5b67bc3fdef8c83e5eea5ae
-#EXTINF:-1 group-title="Basketball",09:00 - 31/12 - UTAH JAZZ VS NEW YORK KNICKS - HD 1
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=df702503e10bfd89bb1cebaed22e1d92&wsABSTime=1798747599
+#EXTINF:-1 group-title="Basketball",15:30 - 02/01 - ADELAIDE 36ERS VS SEM PHOENIX - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798676065-0-0-da106a398a1919a32f76b2229e869efd
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704137-0-0-67293d01772a1febbad31252bd2bf87e
+#EXTINF:-1 group-title="Basketball",16:00 - 02/01 - NEW TAIPEI CTBC DEA VS FORMOSA DREAMERS - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=e14f61bc2ddcf99d52ef003de6c7f383&wsABSTime=1798747588
+#EXTINF:-1 group-title="Basketball",16:00 - 02/01 - YANKEY ARK VS FUBON BRAVES - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=22394a133b50e172b7f58a100fa8aa9d&wsABSTime=1798747714
+#EXTINF:-1 group-title="Basketball",17:00 - 02/01 - ESENLER EROKSPOR VS DENIZLI BASKET - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=8cbaddacf13796f8cc1dd2f9f6f742bb&wsABSTime=1798747464
+#EXTINF:-1 group-title="Basketball",18:35 - 02/01 - FUJIAN JINJIANG TOURISM VS LIAONING FLYING - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=1ace1e117c809bc7f92f57d1dde68b1d&wsABSTime=1798747472
+#EXTINF:-1 group-title="Basketball",18:35 - 02/01 - GUANGDONG SUNSHINE VS BEIJING ROYAL - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=8ba3ea3c7616f090f78914a4a63a137b&wsABSTime=1798747488
+#EXTINF:-1 group-title="Basketball",18:35 - 02/01 - JILIN NORTHEAST TIGERS VS NANJING MONKEY KINGS - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=0007ec228e1fe0f4b8acddcb231c7484&wsABSTime=1798747519
+#EXTINF:-1 group-title="Basketball",18:35 - 02/01 - ZHEJIANG CHOUZHOU VS SHENZHEN LEOPARDS - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=76462e964038335bc1d8c104d1538a3b&wsABSTime=1798747723
+#EXTINF:-1 group-title="Basketball",19:30 - 02/01 - FENERBAHÇE ISTANBUL VS GALATASARAY MCT TECHNIC - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=d2df356ae82181d0c6479091479e0f47&wsABSTime=1798747470
+#EXTINF:-1 group-title="Basketball",21:00 - 02/01 - BAYERN MUNCHEN VS RATIOPHARM ULM - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=13986569d8f23ebfec14e92c1517404e&wsABSTime=1798747399
+#EXTINF:-1 group-title="Basketball",22:00 - 02/01 - TURK TELEKOM VS BAHCESEHIR KOLEJI - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=bdc577597be6aece6bd4d2cf7e20b1b6&wsABSTime=1798747680
+#EXTINF:-1 group-title="Basketball",23:00 - 02/01 - COPENHAGEN VS GLADSAXE - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=13a077acf7ee83b6dc3d7efc70514855&wsABSTime=1798747431
+#EXTINF:-1 group-title="Basketball",00:00 - 03/01 - MONBUS OBRADOIRO VS VALENCIA - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel43/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=6b9138e50894ced65e34878a83176872&wsABSTime=1798747571
+#EXTINF:-1 group-title="Basketball",00:30 - 03/01 - WÜRZBURG VS GLADIATORS TRIER - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=b1841c22bc9fe769c798e4c05ec89116&wsABSTime=1798747710
 #EXTINF:-1 group-title="Tennis",10:00 - 31/12 - CHASE FERGUSON VS FLYNN CARUANA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel53/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel53/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel53.flv?wsSecret=8a6a8698dc18d033de9444113bd23889&wsABSTime=1798719005
-#EXTINF:-1 group-title="Basketball",10:00 - 31/12 - COACHELLA VALLEY LAKERS VS MEMPHIS HUSTLE - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=3b4b0d931df3914e34bf87133ce8d787&wsABSTime=1798719014
+https://live1.zelvarmediatransit.com/live/channel53.flv?wsSecret=a3328cdfe150bcbecbde0b0bad15d381&wsABSTime=1798747419
 #EXTINF:-1 group-title="Tennis",10:00 - 31/12 - DIMITRI BAGARIC VS JEREMY BEALE - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel55/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel55/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel55.flv?wsSecret=b6e635db601ef71a247a46a3f26df92a&wsABSTime=1798719033
-#EXTINF:-1 group-title="Basketball",10:00 - 31/12 - GOLDEN STATE WARRIORS VS HOUSTON ROCKETS - TOMMY
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel55.flv?wsSecret=88b6fa62cf79e342ab82eccd5f23e929&wsABSTime=1798747448
+#EXTINF:-1 group-title="Football",13:00 - 31/12 - BATU KETEMA VS MENGE BELASHANGUL - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
-#EXTINF:-1 group-title="Basketball",10:00 - 31/12 - GOLDEN STATE WARRIORS VS HOUSTON ROCKETS - HD TOMMY
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=2573861d4ab436ad11b70dfcd341650c&wsABSTime=1798747397
+#EXTINF:-1 group-title="Football",13:30 - 31/12 - GARHWAL FC VS HINDUSTAN FC - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798675860-0-0-58b0432f4db9d948b140533b5e3c98ea
-#EXTINF:-1 group-title="Tennis",10:00 - 31/12 - KANATA OZAKI VS SUZUKI EITA - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel54/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel54/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel54.flv?wsSecret=11c9a126698d1e65a729a4fb4365eb31&wsABSTime=1798719101
-#EXTINF:-1 group-title="Basketball",10:00 - 31/12 - OREGON STATE VS WESTERN OREGON - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=5607b5bac91c196a20327bab4415fbd6&wsABSTime=1798719192
-#EXTINF:-1 group-title="Basketball",11:00 - 31/12 - NỮ NEVADA VS NỮ HAWAII - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=80a8b9ba22397553e880d829c521b774&wsABSTime=1798719172
-#EXTINF:-1 group-title="Football",11:30 - 31/12 - BIDHANNAGAR MSA U21 VS PUNJAB FC U21 - HD 1
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=d3e269b80194430448d126eaeba8f60b&wsABSTime=1798718983
-#EXTINF:-1 group-title="Football",12:15 - 31/12 - NỮ CENTRAL MARINERS VS NỮ MELBOURNE CITY - KEN
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel18.flv
-#EXTINF:-1 group-title="Football",12:15 - 31/12 - NỮ CENTRAL MARINERS VS NỮ MELBOURNE CITY - HD KEN
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798675967-0-0-59918892d49c2bb61a615efa84bc9f7e
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel22.flv?wsSecret=97830e91b2e251d317ce1e9f54a940d1&wsABSTime=1798747476
 #EXTINF:-1 group-title="Basketball",13:30 - 31/12 - LLLAWARRA HAWKS VS SEM PHOENIX - KOBE
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -813,7 +713,17 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798675932-0-0-835b7025e29483b6be1b863c2d4416a5
+https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798704358-0-0-edc731784219ed7fa6f784cda205348e
+#EXTINF:-1 group-title="Tennis",14:00 - 31/12 - MAIKO UCHIJIMA/MICHIKA OZEKI VS MARIA GOLOVINA/ELINA NEPLIY - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel50.flv?wsSecret=3ad47bd6f65dced0fe8a96f05caa93bd&wsABSTime=1798747557
+#EXTINF:-1 group-title="Football",14:00 - 31/12 - NỮ KIRKOS FC VS NỮ KEDUS GIORGIS - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel23/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel23/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel23.flv?wsSecret=997e4e215e9fc69842cff45f8bc7cc44&wsABSTime=1798747596
 #EXTINF:-1 group-title="Football",15:00 - 31/12 - CLB CENTRAL COAST VS MELBOURNE CITY - ROY
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -823,12 +733,17 @@ https://live1080.nyxelledgepipeline.com/live/channel1.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675807-0-0-643183cd03fd8f79a8e6792f6fe59fd9
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704221-0-0-5161ed30bce821e1977303b5bbe57be1
 #EXTINF:-1 group-title="Basketball",15:00 - 31/12 - NỮ TOWNSVILLE FIRE VS NỮ BENDIGO SPIRIT - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=34f92162b5edc914532cf9ba27f0a46d&wsABSTime=1798719181
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=0f4f157acb4aee10afa3acacd5269c5b&wsABSTime=1798747610
+#EXTINF:-1 group-title="Football",15:30 - 31/12 - ADAMAS UNITED U21 VS SPORTS ODISHA U21 - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=1210674493702a0cef79d23d0808c98c&wsABSTime=1798747329
 #EXTINF:-1 group-title="Basketball",15:30 - 31/12 - CAIRNS TAIPANS VS NEW ZEALAND BREAKERS - TOMMY
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -838,7 +753,12 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798675797-0-0-a02a5e814c8b33d28ee9cba16b8b56d7
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798704214-0-0-90e691c4e070510f584cfeff498df273
+#EXTINF:-1 group-title="Tennis",15:30 - 31/12 - SYDNEY ZICK VS TIMOFEI DEREPASKO - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel51/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel51/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel51.flv?wsSecret=1591315ac69a8c89a79540f40f51a77c&wsABSTime=1798747672
 #EXTINF:-1 group-title="Football",15:45 - 31/12 - NEGERI SEMBILAN IL VS MANJUNG CITY FC - ZANE
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -848,7 +768,22 @@ https://live1080.nyxelledgepipeline.com/live/channel22.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001798675954-0-0-a1478f4a1f10626daeeb188b322e2d4c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001798704386-0-0-7436eccec6f40b7a7d94e1cbf9801d0b
+#EXTINF:-1 group-title="Tennis",16:00 - 31/12 - RYAN NIJBOER VS ALEXANDRE AUBRIOT - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel52/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel52/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel52.flv?wsSecret=ff5a695f2a176b1ef726315417bd58a4&wsABSTime=1798747640
+#EXTINF:-1 group-title="Tennis",17:00 - 31/12 - KARIM BENNANI VS ALEX MARTI PUJOLRAS - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel53/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel53/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel53.flv?wsSecret=5d05921d7ef508fcb48674b7b472f02b&wsABSTime=1798747528
+#EXTINF:-1 group-title="Football",17:00 - 31/12 - LIDETA SUB CITY VS ADDIS KETEMA - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel21/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=e47d9c369a9241f92671b898c1769f15&wsABSTime=1798747546
 #EXTINF:-1 group-title="Volleyball",17:00 - 31/12 - NỮ HYUNDAI HILLSTATE VS NỮ EXPRESSWAY CO - VIC
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -858,7 +793,7 @@ https://live1080.nyxelledgepipeline.com/live/channel32.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-32/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798675968-0-0-5313fe1f881c6f76afc42aa1eff2670b
+https://live2.vortexstreamnodecdn.com/livecdn/channel-32.flv?auth_key=3000001798704400-0-0-44fa7ce3d1d7a22ecafca337fa07ac5e
 #EXTINF:-1 group-title="Basketball",17:00 - 31/12 - SUWON SONICBOOM VS GOYANG SONO - KOBE
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -868,7 +803,7 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798676051-0-0-4ae95b34eaf2ce14f7449845adc5720c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798704474-0-0-22adb8460f5fe1c83251ca51d99641f6
 #EXTINF:-1 group-title="Volleyball",17:00 - 31/12 - WOORI VS HYUNDAI SKYWALKERS - TYSON
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel33/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -878,12 +813,17 @@ https://live1080.nyxelledgepipeline.com/live/channel33.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-33/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-33/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-33.flv?auth_key=3000001798676100-0-0-ce087293b6fa44d18023b663d2d61f2d
+https://live2.vortexstreamnodecdn.com/livecdn/channel-33.flv?auth_key=3000001798704513-0-0-e5507fd35f5a8c5835fe05c1a71dda0c
 #EXTINF:-1 group-title="Football",18:00 - 31/12 - COASTAL UNION VS MBEYA CITY - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=f6fa0be58bdbb103b4ea43216c60ea73&wsABSTime=1798719016
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=1b5224ce1e77a123f53882c4f76fa064&wsABSTime=1798747426
+#EXTINF:-1 group-title="Football",18:00 - 31/12 - DAMASCUS AL-AHLI VS HUTTEEN FC - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel23/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel23/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel23.flv?wsSecret=5104d7633e5e2b445c4d58d1ac2efb23&wsABSTime=1798747441
 #EXTINF:-1 group-title="Football",18:00 - 31/12 - FC FELGUEIRAS VS ESTRELA AMADORA - RIO
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -893,7 +833,12 @@ https://live1080.nyxelledgepipeline.com/live/channel16.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798675851-0-0-d197a505c2c18880a2208b3190cb3174
+https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798704271-0-0-6a12a8393330170c76f2e95e48f25c75
+#EXTINF:-1 group-title="Football",18:00 - 31/12 - NỮ YASA VS NỮ CHOMA WARRIORS - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel22/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel22.flv?wsSecret=a3d076612be816fd119fa2796a294d67&wsABSTime=1798747614
 #EXTINF:-1 group-title="Football",18:15 - 31/12 - AL KARKH VS ZAKHO SC - JOHAN
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -903,7 +848,7 @@ https://live1080.nyxelledgepipeline.com/live/channel12.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001798675741-0-0-0250331024a9a85cd999c69ee48065d9
+https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001798704158-0-0-90d82b1ab5f117bad6f8a1a06c5a5b0e
 #EXTINF:-1 group-title="Football",18:15 - 31/12 - DUHOK VS AL-KAHRABA CLUB - NEMO
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -913,12 +858,12 @@ https://live1080.nyxelledgepipeline.com/live/channel17.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001798675847-0-0-8f0deb0ac8023458296960d51cc25edb
+https://live2.vortexstreamnodecdn.com/livecdn/channel-17.flv?auth_key=3000001798704262-0-0-ae8046b1c53d83461e1463f51d209deb
 #EXTINF:-1 group-title="Football",18:30 - 31/12 - XINFENG TEAM VS DINGNAN TEAM - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=195398225b95f3fb3fdb1fda58a6a568&wsABSTime=1798719291
+https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=b8e1b7fdab33e15de13d3ff64f98c5fd&wsABSTime=1798747711
 #EXTINF:-1 group-title="Basketball",18:35 - 31/12 - ZHEJIANG CHOUZHOU VS FUJIAN JINJIANG TOURISM - TOMMY
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -928,12 +873,12 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-29/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798676106-0-0-8d3716d58a3277c9c6522a7c5f1e9418
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001798704526-0-0-5408b862f2470277ecbe6333a2ad3863
 #EXTINF:-1 group-title="Football",18:55 - 31/12 - AL ETTIFAQ (R) VS AL WATAN (Y) - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=f886839ada69f1ae94ded7b8a18f12c2&wsABSTime=1798718921
+https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=fcd9aa100bb05f58328cfbc58edc3c9e&wsABSTime=1798747337
 #EXTINF:-1 group-title="Football",19:00 - 31/12 - DOGRA FC VS AL-RAMTHA SC - FILIP
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -943,7 +888,7 @@ https://live1080.nyxelledgepipeline.com/live/channel19.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798675842-0-0-e056506f415c1bece28225b6c36af33c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798704258-0-0-0a66e7b5ad34f7800e9883fbbe6ae2b1
 #EXTINF:-1 group-title="Basketball",19:00 - 31/12 - GUANGDONG SUNSHINE VS LIAONING FLYING - ALAN
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -953,17 +898,17 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-25/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798675871-0-0-bfb2a6f29a3b73a36886a3b208c1acc2
+https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798704295-0-0-896690f0715b39d5f8fb7d8c263dbdc6
 #EXTINF:-1 group-title="Basketball",19:30 - 31/12 - ANYANG JUNGKWANJANG VS SEOUL THUNDERS - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798675760-0-0-5eacb26e215d1756a8d1ba17e295b2ee
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798704176-0-0-ca36d1b0f5ec06191e9000b7c9dd49a2
 #EXTINF:-1 group-title="Football",19:40 - 31/12 - DAMAC VS AL-JABALAIN - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel30/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel30/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel30.flv?wsSecret=dd6e341b8ee4984b5506b4366a5261ac&wsABSTime=1798719024
+https://live1.zelvarmediatransit.com/live/channel30.flv?wsSecret=84f60d0265444c9bcb60b4c2c92d1007&wsABSTime=1798747439
 #EXTINF:-1 group-title="Football",19:45 - 31/12 - SUR SC VS DHOFAR SCSC - RAVEN
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -973,27 +918,17 @@ https://live1080.nyxelledgepipeline.com/live/channel21.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798676049-0-0-cbbe98ff78f75bf0a06f9948a65d972e
+https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798704473-0-0-7a4afcf97a9690114138f269ac8c7af9
 #EXTINF:-1 group-title="Basketball",20:00 - 31/12 - ALBA BERLIN VS ROSTOCK SEAWOLVES - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=1f83dabf46db85f3fbda50952b70a534&wsABSTime=1798718953
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=7d728e681bdc558ad3857f408756df80&wsABSTime=1798747369
 #EXTINF:-1 group-title="Football",20:00 - 31/12 - POLISI TANZANIA FC VS SIMBA SC - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=9eb637b9aa654d53bfc707fd3e10ad70&wsABSTime=1798719200
-#EXTINF:-1 group-title="Football",20:00 - 31/12 - PYRAMIDS FC VS BANK EL AHLY - MAX
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1080.nyxelledgepipeline.com/live/channel6.flv
-#EXTINF:-1 group-title="Football",20:00 - 31/12 - PYRAMIDS FC VS BANK EL AHLY - HD MAX
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798676010-0-0-8b2889f3973f7766a8c3565f74eaff09
+https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=d59855fc8764224d844a78650ed4e590&wsABSTime=1798747625
 #EXTINF:-1 group-title="Football",20:00 - 31/12 - ZAMALEK VS ENPPI - NICK
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -1003,7 +938,7 @@ https://live1080.nyxelledgepipeline.com/live/channel5.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001798676105-0-0-e3cd3792377aea3ea4284668046e6e48
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001798704524-0-0-de25d44b85f2752dea6f2ea1c5ab3376
 #EXTINF:-1 group-title="Football",20:10 - 31/12 - AL-ETTIFAQ VS AL FAYHA - BRADY
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -1013,7 +948,7 @@ https://live1080.nyxelledgepipeline.com/live/channel15.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798675733-0-0-6e88062462a4b7a424d402efa1df60ec
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798704143-0-0-3c20d4634d6e9d6ade657ab52d6d2ad9
 #EXTINF:-1 group-title="Football",20:30 - 31/12 - AL GHARRAF VS AL KARMA - HIRO
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -1023,37 +958,52 @@ https://live1080.nyxelledgepipeline.com/live/channel14.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001798675733-0-0-6b81959baf77d831285b0af2222faaef
+https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001798704150-0-0-fb94546fef776afcbd46685087b39cc3
 #EXTINF:-1 group-title="Football",20:30 - 31/12 - KHALEEJ SART VS AL-TAHADDI - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=4ae962deacaf1322fedcf04a091f7e13&wsABSTime=1798719114
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=be2c01ab8879f55fdbc13174b772ca2e&wsABSTime=1798747537
+#EXTINF:-1 group-title="Tennis",21:00 - 31/12 - WALID AHOUDA/DLIMI YASSINE VS YASSINE SMIEJ/JAY CLARKE - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel54/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel54/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel54.flv?wsSecret=6fdb1ec2f30ebe773d2d2c4df433d55d&wsABSTime=1798747694
 #EXTINF:-1 group-title="Football",21:30 - 31/12 - AMMANFORD VS TREFELIN BGC - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=c0145181e63d7814d6b4c7bf572dd1ca&wsABSTime=1798718957
+https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=d2b7bae72887ca4f255c61a285aa0eb5&wsABSTime=1798747375
 #EXTINF:-1 group-title="Football",21:30 - 31/12 - MS JERUSALEM VS SHIMSHON TEL AVIV - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=a4b24794a4eec3b0a55801c8dba3dede&wsABSTime=1798719142
+https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=4ab033c9c82e1b7a6cd0f087a5a9d088&wsABSTime=1798747572
 #EXTINF:-1 group-title="Basketball",22:00 - 31/12 - AL KHALEEJ VS TARAJI - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=988584572c966c920c204600d4e6c1f5&wsABSTime=1798718941
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=227249e5ad26315f1414f21916854669&wsABSTime=1798747353
 #EXTINF:-1 group-title="Football",22:00 - 31/12 - ARDS FC VS BALLINAMALLARD UNITED - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=fadf7c6be237479accded8fcbe3eab1b&wsABSTime=1798718963
+https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=d6f7080d16a58de49265f9678a71478a&wsABSTime=1798747381
+#EXTINF:-1 group-title="Football",22:00 - 31/12 - QUERETARO FC VS NECAXA - LOGAN
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1080.nyxelledgepipeline.com/live/channel23.flv
+#EXTINF:-1 group-title="Football",22:00 - 31/12 - QUERETARO FC VS NECAXA - HD LOGAN
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798704437-0-0-22fcf192a172d28d1942acd717383c63
 #EXTINF:-1 group-title="Football",22:00 - 31/12 - STRABANE ATHLETIC VS WARRENPOINT TOWN - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=c93adab08db6bede2dc4a60a39129915&wsABSTime=1798719241
+https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=8000a8625a424f22f9e342fd9f36c4b5&wsABSTime=1798747666
 #EXTINF:-1 group-title="Football",22:10 - 31/12 - AL KHOLOOD VS AL HAZEM - FABIO
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -1063,7 +1013,7 @@ https://live1080.nyxelledgepipeline.com/live/channel2.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798675748-0-0-39587738d8eed513307468dc6969ccd3
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798704164-0-0-97d86470e8f86c0fc58897f0c72e8973
 #EXTINF:-1 group-title="Football",22:20 - 31/12 - SOHAR SC VS SAHAM SC - XMEN
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -1073,27 +1023,27 @@ https://live1080.nyxelledgepipeline.com/live/channel13.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001798676040-0-0-efa4e1c829451bfe8eb4f4aea58d9dd8
+https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001798704464-0-0-05e0d93aec25886592b96bdd49b90618
 #EXTINF:-1 group-title="Football",22:30 - 31/12 - AL SHOMOOA VS ASSABAH - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=ab4ef5402bb584dfceb1e12cefe05a9e&wsABSTime=1798718950
+https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=20b00bbc8e9fca45aa3753fe6bb7cc6a&wsABSTime=1798747368
 #EXTINF:-1 group-title="Football",23:00 - 31/12 - AL HILAL BENGHAZI VS AL AHLY BENGHAZI - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=9e0f1c8f41cce41bfc0fe30d8dda17d0&wsABSTime=1798718929
+https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=6fad1e4837057ec5b2a637d9ffe898cb&wsABSTime=1798747344
 #EXTINF:-1 group-title="Basketball",23:00 - 31/12 - BASKETBOL BRNO VS USK PRAGUE - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=8d6c930d07f66866736c5b8cb006fe85&wsABSTime=1798718982
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=678d8e0d82777204d24f3a9f69dce2a1&wsABSTime=1798747395
 #EXTINF:-1 group-title="Football",23:00 - 31/12 - JKT TANZANIA VS MASHUJAA FC - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=f693b3fda64b83f995fde00e6375c551&wsABSTime=1798719100
+https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=323cb7854619811759e7ba442e051958&wsABSTime=1798747523
 #EXTINF:-1 group-title="Football",23:00 - 31/12 - NAFT MISSAN VS KARBALAA - TONI
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -1103,14 +1053,24 @@ https://live1080.nyxelledgepipeline.com/live/channel9.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001798675952-0-0-3f72bdae9e22d80cddf619c795e5b9bc
+https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001798704382-0-0-7cc02a03e4a154cd344ecff7b2ff4f11
 #EXTINF:-1 group-title="Football",23:00 - 31/12 - NZEIDANE VS ASC KEDIA - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=b8c656197541ef666f603071b6e82201&wsABSTime=1798719185
+https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=cc1fdeb5e4e5dd0e6cd81b402fe8649f&wsABSTime=1798747616
 #EXTINF:-1 group-title="Football",23:00 - 31/12 - SPORT CLUB DIMONA VS MACCABI ASHDOD - HD 1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=2018dd6bf7173974e0b64ebb9d34c2df&wsABSTime=1798719239
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=c49306a018bca25bf0b160bb6b2bba95&wsABSTime=1798747663
+#EXTINF:-1 group-title="Tennis",23:30 - 31/12 - COLSON WELLS VS KARL POLING - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel50.flv?wsSecret=7d6397f04802e58033433dc1b9351d41&wsABSTime=1798747428
+#EXTINF:-1 group-title="Tennis",23:30 - 31/12 - CYRUS MAHJOOB VS SEAN HILL - HD 1
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel51/off-tvc?is_off_add=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel51/off-tvc?is_off_add=false","User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"}
+https://live1.zelvarmediatransit.com/live/channel51.flv?wsSecret=0f1288958851ebbfa7c57bbbff167139&wsABSTime=1798747435
